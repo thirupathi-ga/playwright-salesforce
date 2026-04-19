@@ -1,0 +1,9 @@
+# Environment files (never commit secrets)
+.env
+.env.*
+!.env.example
+
+# Node modules and outputs
+node_modules/
+playwright-report/
+test-results/

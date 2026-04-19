@@ -1,0 +1,32 @@
+{
+  "name": "playwright-salesforce-framework",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "typecheck": "tsc --noEmit",
+    "test:qa": "cross-env ENV=qa playwright test",
+    "test:qa:headed": "cross-env ENV=qa playwright test --headed --workers=1",
+    "test:uat1": "cross-env ENV=uat1 playwright test",
+    "test:uat2": "cross-env ENV=uat2 playwright test",
+    "test:uat3": "cross-env ENV=uat3 playwright test",
+    "test:uat4": "cross-env ENV=uat4 playwright test",
+    "test:uat4:headed": "cross-env ENV=uat4 playwright test --headed",
+    "test:ui:qa": "cross-env ENV=qa playwright test --ui",
+    "test:ui:uat1": "cross-env ENV=uat1 playwright test --ui",
+    "test:ui:uat2": "cross-env ENV=uat2 playwright test --ui",
+    "test:ui:uat3": "cross-env ENV=uat3 playwright test --ui",
+    "test:ui:uat4": "cross-env ENV=uat4 playwright test --ui",
+    "test:ci": "cross-env CI=true ENV=qa playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.44.0",
+    "@types/node": "^20.0.0",
+    "cross-env": "^7.0.3",
+    "typescript": "^5.4.0"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.0",
+    "otplib": "^13.4.0"
+  }
+}
